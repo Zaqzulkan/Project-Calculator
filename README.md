@@ -10,4 +10,9 @@ Plain HTML and JavaScript. Even the styling is JavaScript, because nobody stoppe
 
 **Known issue:** the decimal point only works for the first number. The second one has to stay whole and be happy about it.
 
+## What I practiced
+
+- Keeping track of state: first number, operator, second number
+- Event listeners on a lot of buttons
+
 Part of [The Odin Project](https://www.theodinproject.com/).
